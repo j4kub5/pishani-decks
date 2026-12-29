@@ -1,4 +1,4 @@
-# AGENTS.md — Pishani Decks
+# AGENTS.md — Pishani Decks (v2.0)
 
 ## Cel repozytorium
 
@@ -19,20 +19,20 @@ Konfiguracja synchronizacji: `j4kub5/pishani-decks`, gałąź `main`, katalog `d
 ```json
 {
   "id": "pl-przykladowe-zwierzeta",
-  "title": "Zwierzęta",
+  "title": "😎 Zwierzęta",
   "tag": "Przyroda",
   "blurb": "Zwierzęta domowe, dzikie i egzotyczne.",
   "words": [
-    "Żyrafa",
-    "Wiewiórka",
-    "Krokodyl",
-    "Panda wielka",
-    "Jeż"
+    "😎 Żyrafa",
+    "😎 Wiewiórka",
+    "😎 Krokodyl",
+    "🤔 Dziobak",
+    "😎 Jeż"
   ]
 }
 ```
 
-Wszystkie pięć pól jest wymaganych. Używaj wyłącznie tych pól; nie dodawaj numeracji, odpowiedzi, wskazówek, poziomów trudności ani metadanych synchronizacji.
+Przykład jest skrócony. Zachowaj dokładnie te pięć pól. Trudność oznaczaj wyłącznie prefiksem emoji w `title` i każdym elemencie `words`. Nie dodawaj osobnych pól trudności, numeracji, odpowiedzi, wskazówek ani metadanych synchronizacji. Limity długości obejmują prefiks.
 
 | Pole | Typ | Wymagania techniczne |
 | --- | --- | --- |
@@ -62,22 +62,63 @@ Poniższe zasady to konwencje redakcyjne, nie dodatkowe wymagania parsera. Konkr
 - Domyślnie twórz talie po polsku, z poprawnymi znakami diakrytycznymi, naturalną pisownią i nazwami rozpoznawalnymi przez polskich graczy.
 - Dobieraj spójny temat, jednoznaczny tytuł, zwięzły tag kategorii i krótki opis, który pomaga wybrać talię przed grą.
 - Każdy element `words` to pojedyncze samodzielne hasło do odgadnięcia. Preferuj słowa, nazwy własne i krótkie frazy zamiast pełnych zdań, definicji czy pytań. Dłuższe nazwy dopuszczaj, jeśli są naturalne i czytelne na telefonie.
-- Dobieraj różnorodne, grywalne hasła: dające się opisać lub pokazać bez wypowiadania samego hasła. Unikaj sztucznego wypełniania listy, przypadkowych skojarzeń i nadmiernie podobnych wariantów.
-- Dopasuj trudność do zamówionej grupy graczy; jeśli nie określono inaczej, wybierz większość haseł powszechnie rozpoznawalnych i domieszkę trudniejszych. Nie mieszaj języków bez uzasadnienia tematem.
-- Usuń duplikaty dokładne i znaczeniowe w obrębie talii (np. warianty wielkości liter, zbędne synonimy). Powtórzenie sensownego hasła w innej tematycznej talii jest dopuszczalne.
-- Pełnowartościowa talia ma umożliwiać wielokrotne rozgrywki bez szybkiego wyczerpania puli. Domyślnie celuj w 300–500 unikalnych, wartościowych haseł (co najmniej 200 dla standardowej talii); dla szerokich tematów preferuj 500–1000 lub więcej, jeśli można utrzymać jakość i zmieścić się w limitach źródła. Mniejsze talie są uzasadnione w przypadku wąskich, zamkniętych tematów, przykładów i testów. Nie uzupełniaj na siłę. Zachowaj liczbę wskazaną przez użytkownika.
-- Projektuj różnorodność w skali całej puli, nie tylko pojedynczej rundy. Pishani priorytetowo losuje dotychczas niewidziane hasła w kolejnych rundach; większa pula opóźnia powtórzenia. Przy 20 wykorzystanych hasłach na rundę 300–500 różnych haseł wystarcza orientacyjnie na 15–25 rund przed wyczerpaniem puli. Liczba zależy od tempa gry, stanu zapisanych statystyk i faktycznie wykorzystanych haseł.
+- Najważniejsza jest zgadywalność pod presją czasu. Domyślnie pisz dla dorosłych graczy z wiedzą ogólną. Celuj w odgadnięcie większości haseł w około 10 sekund i orientacyjnie 75–85% trafień. Są to cele redakcyjne. Nie przedstawiaj ich jako zmierzonej skuteczności.
+- Standardowa talia zawiera co najmniej 200 unikalnych haseł. Zwykle wystarczy 200–400. Rozszerzaj pulę, gdy temat na to pozwala. Nie wyrównuj liczebności kosztem jakości. Dla wąskich tematów, przykładów i testów dopuszczaj mniejsze pule.
+- Nie mieszaj języków bez uzasadnienia tematem.
 - Weryfikuj pisownię nazw własnych i fakty, gdy ich poprawność jest niepewna. Nie kopiuj cudzych gotowych list w całości bez odpowiednich praw. Nie dodawaj prywatnych danych, sekretów ani informacji nieprzeznaczonych do publicznego repozytorium.
+
+### Test grywalności
+
+Oceń każde nowe lub zmieniane hasło, biorąc pod uwagę temat talii.
+
+1. Czy gracz prawdopodobnie zna pojęcie?
+2. Czy da się je opisać lub pokazać bez użycia słów z hasła?
+3. Czy potrafisz wskazać dwa naturalne sposoby naprowadzenia gracza?
+4. Czy skojarzenia prowadzą do konkretnej odpowiedzi? Uznaj naturalne odpowiedniki znaczeniowe. Odrzuć frazy wymagające odtworzenia przypadkowych szczegółów lub dokładnego brzmienia.
+5. Czy odgadnięcie w krótkim czasie jest realistyczne?
+
+Jeżeli odpowiedź brzmi „nie”, uprość lub wymień hasło. W profilu ambitnym można obniżyć wymaganie powszechnej znajomości pojęcia. Stosuj pozostałe kryteria we wszystkich taliach. Przykładowo „latająca krowa” daje się pokazać dwoma gestami, a „pingwin negocjujący kredyt hipoteczny” wymaga odgadnięcia kilku niezależnych szczegółów.
+
+## Oznaczenia trudności
+
+Oceń łącznie znajomość pojęcia, łatwość opisu i możliwość szybkiego odgadnięcia. Użyj dokładnie jednego emoji i jednej zwykłej spacji przed tekstem hasła oraz przed nazwą talii.
+
+| Emoji | Wartość | Hasło | Średnia talii |
+| --- | ---: | --- | --- |
+| 😎 | 1 | Powszechnie znane, oczywiste skojarzenia | poniżej 1,50 |
+| 🤔 | 2 | Wymaga namysłu lub pomysłowego opisu | od 1,50 do poniżej 2,50 |
+| 🤯 | 3 | Wymaga większej wiedzy lub trudniejszych skojarzeń | od 2,50 |
+
+Po zmianie puli lub ocen oblicz średnią arytmetyczną wartości wszystkich haseł. Dobierz emoji tytułu według średniej przed zaokrągleniem. Nie zapisuj średniej w JSON. Poprawny tytuł to `😎 Zwierzęta`. Nie dopisuj liczbowej oceny trudności.
+
+### Profile redakcyjne
+
+Dla nowych talii domyślnie wybieraj profil łatwy. Proporcje są orientacyjne. Nie zmieniaj ocen tylko po to, aby osiągnąć zadany rozkład. Emoji tytułu zawsze wynika z zawartości.
+
+| Profil | 😎 | 🤔 | 🤯 | Talie |
+| --- | ---: | ---: | ---: | --- |
+| Bardzo łatwy | 90% | 10% | 0% | Życie codzienne, Impreza i humor |
+| Łatwy | 75% | 23% | 2% | Geografia świata, Zwierzęta, Rośliny, Zawody, Gry komputerowe, Marki i produkty, Wynalazki i odkrycia, Sławni ludzie, Ekonomia i biznes, Absurdalne sytuacje |
+| Średni | 55% | 40% | 5% | Kosmos, Nauka, Komputery, Nietypowe słowa, Pojęcia abstrakcyjne |
+| Ambitny | 35% | 50% | 15% | Trudne słowa |
+
+## Generowanie i czyszczenie
+
+1. Określ zakres tematyczny, profil i planowaną liczbę nowych haseł. Przy tworzeniu talii przygotuj o 30–50% więcej kandydatów, niż zamierzasz opublikować.
+2. Przeprowadź test grywalności. Skróć rozbudowane frazy, usuń zbędne szczegóły i zastąp niepotrzebny żargon. Zadbaj o różnorodność skojarzeń.
+3. Porównaj hasła w całym katalogu. Do porównania usuń prefiks trudności, znormalizuj Unicode do NFC, przytnij i scal białe znaki oraz pomiń wielkość liter. Zachowaj polskie znaki. Domyślnie pozostaw każde identyczne hasło tylko w jednej talii. Przy konflikcie z talią poza zakresem zadania wybierz innego kandydata w edytowanej talii.
+4. Oceń osobno synonimy, odmiany i podobne warianty. Usuń powtórzenia znaczeniowe w obrębie talii. Jeżeli po selekcji brakuje haseł, przygotuj kolejną partię i powtórz kontrolę.
+5. Przypisz oceny, sprawdź proporcje i wylicz emoji tytułu.
 
 ## Kontrola przed commitem
 
 1. Odczytaj istniejące talie i sprawdź, czy zamówiony temat już istnieje; aktualizuj zamiast dublować, jeśli użytkownik oczekuje rozszerzenia.
 2. Sprawdź ścisłą poprawność JSON i UTF-8 (bez komentarzy, końcowych przecinków i wielokrotnych kluczy obiektu).
 3. Zweryfikuj wszystkie pola, typy, długości, liczbę haseł oraz unikalność ID globalnie w `decks/`. Sprawdź zarezerwowane ID w kodzie Pishani.
-4. Sprawdź duplikaty haseł, poprawność językową, grywalność i sumaryczne limity źródła. Kontroluj wszystkie JSON-y, nie tylko plik zmieniany.
+4. Sprawdź cały katalog pod kątem duplikatów, liczebności i limitów źródła. Zweryfikuj prefiksy, zgodność emoji tytułów ze średnimi i brak liczbowych ocen w tytułach. Osobno oceń język, grywalność oraz zgodność z profilem w zakresie zmian.
 5. Formatuj JSON z wcięciem 2 spacji, jednym hasłem na linię, zachowując Unicode bez zbędnego escapowania i końcowy znak nowej linii.
 6. Sprawdź diff; zachowaj niezmienione ID i pliki spoza zakresu zadania. Nie publikuj wadliwych plików na main nawet przejściowo. Wyjątkiem jest wyraźnie autoryzowany kontrolowany test błędu z późniejszym sprzątaniem.
-7. Po zapisaniu odczytaj wynik i podaj użytkownikowi ścieżkę pliku, tytuł, ID, liczbę haseł oraz wynik walidacji. Nie twierdź, że synchronizacja w przeglądarce została sprawdzona, jeśli zweryfikowano tylko dane na GitHubie.
+7. Po zapisaniu odczytaj wynik i podaj użytkownikowi ścieżkę pliku, tytuł, ID, liczbę haseł oraz wynik walidacji technicznej. Ocenę redakcyjną raportuj oddzielnie. Nie twierdź, że synchronizacja w przeglądarce została sprawdzona, jeśli zweryfikowano tylko dane na GitHubie.
 
 ## Synchronizacja i źródła prawdy
 
